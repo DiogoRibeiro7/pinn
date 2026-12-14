@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796654229868,
+  "lastUpdate": 1797279760464,
   "repoUrl": "https://github.com/DiogoRibeiro7/pinn",
   "entries": {
     "training": [
@@ -458,6 +458,33 @@ window.BENCHMARK_DATA = {
           {
             "name": "burgers_continuous_pinn_train",
             "value": 1.0300947449999853,
+            "unit": "s"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Diogo Ribeiro",
+            "username": "DiogoRibeiro7",
+            "email": "diogo_dj@hotmail.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "fc11ae4482b5fb865e86b7c0398f17a49bd6d84c",
+          "message": "docs: add project logo [skip ci]\n\nAdd a project emblem, its generation prompt, and a README image. Documentation and image assets only.",
+          "timestamp": "2026-10-09T16:06:58Z",
+          "url": "https://github.com/DiogoRibeiro7/pinn/commit/fc11ae4482b5fb865e86b7c0398f17a49bd6d84c"
+        },
+        "date": 1797279759081,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "burgers_continuous_pinn_train",
+            "value": 1.0938761170000078,
             "unit": "s"
           }
         ]
